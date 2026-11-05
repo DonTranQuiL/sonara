@@ -6,6 +6,7 @@
 
 **A cast of 106 TikTok voices for your house — narrators, characters and singing voices, with a dashboard voice bench.**
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=sonara&category=integration)
 [![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DonTranQuiL&repository=sonara&category=integration)
 
 [![GitHub release](https://img.shields.io/github/v/release/DonTranQuiL/sonara?style=for-the-badge&color=00b4d8)](https://github.com/DonTranQuiL/sonara/releases)
@@ -99,7 +100,14 @@ The full list lives in [`const.py`](custom_components/sonara/const.py) (`VOICES_
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (Home Assistant 2026.11 and newer, recommended)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=sonara&category=integration)
+
+1. In Home Assistant, go to **Settings > Marketplace** and search for **Sonara** (or use the button above).
+2. Open it and select **Install**. The setup starts right away, no restart needed.
+
+### HACS (Home Assistant before 2026.11)
 
 Sonara is in the **HACS default list**, so no custom repository is needed:
 
