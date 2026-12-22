@@ -318,6 +318,12 @@ logger:
 
 Project docs: [dontranquil.github.io/sonara](https://dontranquil.github.io/sonara/)
 
+## Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/sonara/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/sonara/security/policy) to report a security issue privately.
+
 ## Credits
 
 - **Philipp Lüttecke** ([@philipp-luettecke](https://github.com/philipp-luettecke/tiktoktts)): original TikTok TTS integration for Home Assistant
